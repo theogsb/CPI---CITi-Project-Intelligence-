@@ -1,0 +1,42 @@
+# ─── Variáveis de ambiente (NUNCA comitar) ───────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── Dados gerados pelo seed (artefatos locais) ──────────────────────
+data/cpi.db
+data/vectorizer.pkl
+
+# ─── Ambiente virtual Python ─────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Cache Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ─── Ferramentas de build / empacotamento ────────────────────────────
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ─── IDEs e editores ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Sistema operacional ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Logs e temporários ──────────────────────────────────────────────
+*.log
+*.tmp
